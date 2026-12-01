@@ -1,0 +1,3 @@
+[{"method":"diasemana","mae":1.6828703703703702,"rmse":2.0412617026301008},{"method":"historico","mae":12.8421225720279,"rmse":14.519896228813055},{"method":"lineal","mae":13.478065730022351,"rmse":14.908095160423125},{"method":"movil","mae":15.028356594886096,"rmse":18.420838042848246}]
+{"added":10000,"skipped":0}
+PASS: initialization, regression, validation, preview, duplicate, persistence, 10k import and rendering calls with mocked DOM
